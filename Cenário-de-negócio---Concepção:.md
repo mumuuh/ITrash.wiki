@@ -6,7 +6,6 @@ Aqui iremos falar sobre:
 3. A descrição sucinta do produto de software que será produzido;
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
 5. Identifique os principais critérios de qualidade para o produto.
-
 ## 1. O problema ou oportunidade percebida.
 
 A coleta de lixo é uma atividade essencial para a limpeza urbana, mas muitas vezes é mal **planejada** ou **executada**, o que pode levar à geração de resíduos sólidos em locais inadequados, como calçadas, ruas e praças. Isso pode causar **problemas ambientais**, de **saúde pública** e de **estética urbana.**
