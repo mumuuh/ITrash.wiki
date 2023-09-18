@@ -102,3 +102,9 @@ Se não houver horários de coleta disponíveis, o sistema exibirá uma mensagem
 Foi usada a modelagem conceitual para definir as entidades principais e seus atributos, e a modelagem de casos de uso para mostrar como essas entidades estão relacionadas aos casos de uso do sistema.
 
 Link para o Wireframe interativo no Figma: [Clique aqui!](https://www.figma.com/proto/5tEkiIDRKmlsJZsLAcv8kK/ITrash-Wireframe?page-id=0%3A1&type=design&node-id=1-4&viewport=609%2C670%2C0.66&t=z0b5aRYJ4K48T7ba-1&scaling=scale-down&starting-point-node-id=1%3A4&mode=design)
+
+# (TG3)
+
+**Levantamento de Requisitos**
+
+![](https://i.imgur.com/b7EQ65d.jpg)
