@@ -108,3 +108,9 @@ Link para o Wireframe interativo no Figma: [Clique aqui!](https://www.figma.com/
 **Levantamento de Requisitos**
 
 ![](https://i.imgur.com/b7EQ65d.jpg)
+
+# (TG4)
+
+**Diagrama de Sequência**
+
+![](https://i.imgur.com/o4MYMYk.png)
