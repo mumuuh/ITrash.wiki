@@ -111,7 +111,7 @@ Link para o Wireframe interativo no Figma: [Clique aqui!](https://www.figma.com/
 
 # (TG4)
 
-**Diagrama de Sequência**
+## **Diagrama de Sequência**
 
 ![](https://i.imgur.com/o4MYMYk.png)
 
