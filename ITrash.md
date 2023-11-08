@@ -125,5 +125,5 @@ Os seguintes padrões GRASP foram aplicados ao diagrama de sequência:
 Descrição de como os padrões foram aplicados e o motivo de sua utilização
 
 **Controller:** O usuário é o controlador do sistema, pois é ele quem inicia a aplicação e solicita as funcionalidades desejadas. Isso garante que o usuário tenha controle sobre o sistema e que suas ações tenham um impacto no sistema.
-Information Expert: O banco de dados é o repositório de informações sobre os horários de coleta, pois é o local mais apropriado para armazenar essas informações.
+**Information Expert:** O banco de dados é o repositório de informações sobre os horários de coleta, pois é o local mais apropriado para armazenar essas informações.
 **Creator:** A aplicação é responsável por criar a interface com o usuário e por solicitar informações ao banco de dados. Isso garante que a interface com o usuário seja criada de forma consistente e que as informações sejam obtidas da fonte correta.
