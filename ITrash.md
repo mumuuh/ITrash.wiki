@@ -132,3 +132,17 @@ Link para o Wireframe interativo no Figma: [Clique aqui!](https://www.figma.com/
 **Information Expert:** O banco de dados é o repositório de informações sobre os horários de coleta, pois é o local mais apropriado para armazenar essas informações.
 
 **Creator:** A aplicação é responsável por criar a interface com o usuário e por solicitar informações ao banco de dados. Isso garante que a interface com o usuário seja criada de forma consistente e que as informações sejam obtidas da fonte correta.
+
+# (TG5)
+
+![](https://i.imgur.com/bC3B74i.png)
+
+Interface do Usuário e Gerenciador de Localização: A Interface do Usuário está conectada ao Gerenciador de Localização porque precisa obter a localização atual do caminhão de lixo para exibir ao usuário.
+
+Interface do Usuário e Gerenciador de Programação: A Interface do Usuário está conectada ao Gerenciador de Programação porque precisa obter a programação de coleta de lixo para exibir ao usuário.
+
+Interface do Usuário e Gerenciador de Notificações: A Interface do Usuário está conectada ao Gerenciador de Notificações porque precisa enviar notificações para o usuário, por exemplo, quando o caminhão de lixo está se aproximando.
+
+Gerenciador de Localização e Gerenciador de Programação: O Gerenciador de Localização está conectado ao Gerenciador de Programação porque o Gerenciador de Programação precisa saber a localização atual do caminhão de lixo para atualizar a programação de coleta.
+
+Todos os componentes e Banco de Dados: Todos os componentes estão conectados ao Banco de Dados porque precisam armazenar e recuperar informações, como a programação de coleta, a localização do caminhão de lixo e as preferências do usuário.
