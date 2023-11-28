@@ -146,3 +146,7 @@ Interface do Usuário e Gerenciador de Notificações: A Interface do Usuário e
 Gerenciador de Localização e Gerenciador de Programação: O Gerenciador de Localização está conectado ao Gerenciador de Programação porque o Gerenciador de Programação precisa saber a localização atual do caminhão de lixo para atualizar a programação de coleta.
 
 Todos os componentes e Banco de Dados: Todos os componentes estão conectados ao Banco de Dados porque precisam armazenar e recuperar informações, como a programação de coleta, a localização do caminhão de lixo e as preferências do usuário.
+
+
+# (TG6)
+![](file:///C:/Users/Murilo/Downloads/pacotes.drawio.png)
