@@ -149,4 +149,4 @@ Todos os componentes e Banco de Dados: Todos os componentes estão conectados ao
 
 
 # (TG6)
-![](file:///C:/Users/Murilo/Downloads/pacotes.drawio.png)
+![image](https://github.com/mumuuh/ITrash/assets/30056875/e254df84-6aa9-4173-b134-b7208822d027)
